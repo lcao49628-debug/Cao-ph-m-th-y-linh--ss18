@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Quản lý sản phẩm</title>
+    <link rel="stylesheet" href="./ktra.css" />
+</head>
+
+<body>
+    <div class="container">
+        <!-- Header -->
+        <header class="header">
+            <h1>Quản lý sản phẩm</h1>
+        </header>
+
+        <!-- Form thêm sản phẩm -->
+        <section class="form-section">
+            <form id="product-form" class="product-form">
+                <div class="form-group">
+                    <label for="product-code">Mã sản phẩm:</label>
+                    <input type="text" id="product-code" name="code" placeholder="Nhập mã sản phẩm" required />
+                </div>
+
+                <div class="form-group">
+                    <label for="product-name">Tên sản phẩm:</label>
+                    <input type="text" id="product-name" name="name" placeholder="Nhập tên sản phẩm" required />
+                </div>
+
+                <div class="form-group">
+                    <label for="product-price">Giá sản phẩm:</label>
+                    <input type="number" id="product-price" name="price" placeholder="Nhập giá sản phẩm" min="0"
+                        step="1000" required />
+                </div>
+
+                <button type="submit" class="btn-add">Thêm</button>
+            </form>
+        </section>
+
+        <!-- Bảng danh sách sản phẩm -->
+        <section class="table-section">
+            <div class="table-wrapper">
+                <table class="product-table">
+                    <thead>
+                        <tr>
+                            <th>STT</th>
+                            <th>Mã</th>
+                            <th>Tên</th>
+                            <th>Giá</th>
+                            <th>Hành động</th>
+                        </tr>
+                    </thead>
+                    <tbody id="product-tbody">
+                        <tr>
+                            <td>1</td>
+                            <td>SP001</td>
+                            <td>Laptop Dell XPS 15</td>
+                            <td>25000000</td>
+                            <td>
+                                <div class="action-buttons">
+                                    <button class="btn-edit">Sửa</button>
+                                    <button class="btn-delete">Xóa</button>
+                                </div>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>2</td>
+                            <td>SP002</td>
+                            <td>iPhone 15 Pro Max</td>
+                            <td>32900000</td>
+                            <td>
+                                <div class="action-buttons">
+                                    <button class="btn-edit">Sửa</button>
+                                    <button class="btn-delete">Xóa</button>
+                                </div>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>3</td>
+                            <td>SP003</td>
+                            <td>Samsung Galaxy S24 Ultra</td>
+                            <td>28900000</td>
+                            <td>
+                                <div class="action-buttons">
+                                    <button class="btn-edit">Sửa</button>
+                                    <button class="btn-delete">Xóa</button>
+                                </div>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>4</td>
+                            <td>SP004</td>
+                            <td>Tai nghe AirPods Pro 2</td>
+                            <td>5990000</td>
+                            <td>
+                                <div class="action-buttons">
+                                    <button class="btn-edit">Sửa</button>
+                                    <button class="btn-delete">Xóa</button>
+                                </div>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>5</td>
+                            <td>SP005</td>
+                            <td>Bàn phím cơ Logitech MX Keys</td>
+                            <td>2990000</td>
+                            <td>
+                                <div class="action-buttons">
+                                    <button class="btn-edit">Sửa</button>
+                                    <button class="btn-delete">Xóa</button>
+                                </div>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>6</td>
+                            <td>SP006</td>
+                            <td>Chuột không dây Logitech MX Master 3</td>
+                            <td>2490000</td>
+                            <td>
+                                <div class="action-buttons">
+                                    <button class="btn-edit">Sửa</button>
+                                    <button class="btn-delete">Xóa</button>
+                                </div>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>7</td>
+                            <td>SP007</td>
+                            <td>Màn hình Dell UltraSharp U2720Q</td>
+                            <td>12900000</td>
+                            <td>
+                                <div class="action-buttons">
+                                    <button class="btn-edit">Sửa</button>
+                                    <button class="btn-delete">Xóa</button>
+                                </div>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>8</td>
+                            <td>SP008</td>
+                            <td>MacBook Pro 14 inch M3</td>
+                            <td>45900000</td>
+                            <td>
+                                <div class="action-buttons">
+                                    <button class="btn-edit">Sửa</button>
+                                    <button class="btn-delete">Xóa</button>
+                                </div>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>9</td>
+                            <td>SP009</td>
+                            <td>iPad Pro 12.9 inch M2</td>
+                            <td>28900000</td>
+                            <td>
+                                <div class="action-buttons">
+                                    <button class="btn-edit">Sửa</button>
+                                    <button class="btn-delete">Xóa</button>
+                                </div>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>10</td>
+                            <td>SP010</td>
+                            <td>Loa Bluetooth JBL Flip 6</td>
+                            <td>3990000</td>
+                            <td>
+                                <div class="action-buttons">
+                                    <button class="btn-edit">Sửa</button>
+                                    <button class="btn-delete">Xóa</button>
+                                </div>
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+    </div>
+
+    <script src="./ktra.js"></script>
+</body>
+
+</html>
